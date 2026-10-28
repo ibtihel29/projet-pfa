@@ -1,0 +1,15 @@
+@"
+*.zip
+*.h5
+*.pt
+*.pth
+*.onnx
+venv/
+.venv/
+__pycache__/
+dataset/
+dataset_42/
+datasetmap70/
+obstacles/
+runs/
+"@ | Set-Content .gitignore
